@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#FAFAFA</color>
+    <color name="gray_mid">#979797</color>
+    <color name="gray_dark">#535353</color>
+    <color name="indigo">#424FB7</color>
+    <color name="pink_bg">#FF4181</color>
+    <color name="primary">#4A148C</color>
+    <color name="primary_light">#B39DDB</color>
+    <color name="primary_10">#1A4A148C</color>
+    <color name="accent">#FF4081</color>
+    <color name="btn_stroke">#804A148C</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="purple_500">#6200EE</color>
+</resources>

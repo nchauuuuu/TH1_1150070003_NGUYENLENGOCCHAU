@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFF8F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- BÀI 1: MÁY TÍNH -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BÀI 1: MÁY TÍNH"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#EEEEEE"
+            android:text="0"
+            android:gravity="end"
+            android:textSize="32sp"
+            android:padding="16dp"
+            android:layout_marginBottom="10dp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:useDefaultMargins="true"
+            android:alignmentMode="alignMargins">
+
+            <!-- Hàng 1 -->
+            <Button android:id="@+id/btn7" android:text="7" />
+            <Button android:id="@+id/btn8" android:text="8" />
+            <Button android:id="@+id/btn9" android:text="9" />
+            <Button android:id="@+id/btnDiv" android:text="÷" />
+
+            <!-- Hàng 2 -->
+            <Button android:id="@+id/btn4" android:text="4" />
+            <Button android:id="@+id/btn5" android:text="5" />
+            <Button android:id="@+id/btn6" android:text="6" />
+            <Button android:id="@+id/btnMul" android:text="×" />
+
+            <!-- Hàng 3 -->
+            <Button android:id="@+id/btn1" android:text="1" />
+            <Button android:id="@+id/btn2" android:text="2" />
+            <Button android:id="@+id/btn3" android:text="3" />
+            <Button android:id="@+id/btnSub" android:text="-" />
+
+            <!-- Hàng 4 -->
+            <Button android:id="@+id/btn0" android:text="0" />
+            <Button android:id="@+id/btnDot" android:text="." />
+            <Button android:id="@+id/btnEqual" android:text="=" />
+            <Button android:id="@+id/btnAdd" android:text="+" />
+
+            <!-- Hàng 5 -->
+            <Button android:id="@+id/btnClear" android:text="C" />
+            <Button android:id="@+id/btnPercent" android:text="%" />
+        </GridLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCC"
+            android:layout_marginVertical="16dp" />
+
+        <!-- BÀI 2: RANDOM & XÚC XẮC -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BÀI 2: RANDOM - XÚC XẮC"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="8dp">
+
+            <Button
+                android:id="@+id/btnRandom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phát số ngẫu nhiên"
+                android:textSize="16sp"
+                android:backgroundTint="#7E57C2"
+                android:textColor="#FFF"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/txtNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textColor="#000" />
+
+            <Button
+                android:id="@+id/btnDice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tung xúc xắc 🎲"
+                android:textSize="16sp"
+                android:backgroundTint="#7E57C2"
+                android:textColor="#FFF"
+                android:layout_marginTop="10dp" />
+
+            <ImageView
+                android:id="@+id/imgDice"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/dice1"
+                android:contentDescription="Xúc xắc" />
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCC"
+            android:layout_marginVertical="16dp" />
+
+        <!-- BÀI 3: GỌI ĐIỆN - NHẮN TIN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BÀI 3: GỌI ĐIỆN - NHẮN TIN"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="10dp">
+
+            <EditText
+                android:id="@+id/edtPhone"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:hint="Nhập số điện thoại"
+                android:inputType="phone"
+                android:gravity="center"
+                android:padding="8dp"
+                android:background="#FFFFFF" />
+
+            <!-- Hai nút gọi điện và nhắn tin nằm cùng hàng -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="12dp">
+
+                <Button
+                    android:id="@+id/btnCall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GỌI ĐIỆN"
+                    android:backgroundTint="#43A047"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="10dp"
+                    android:minWidth="120dp"
+                    android:minHeight="48dp" />
+
+                <Button
+                    android:id="@+id/btnSMS"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NHẮN TIN"
+                    android:backgroundTint="#039BE5"
+                    android:textColor="#FFFFFF"
+                    android:minWidth="120dp"
+                    android:minHeight="48dp" />
+            </LinearLayout>
+
+            <!-- 🟣 Nút chuyển sang Lab 2 nằm riêng, căn giữa -->
+            <Button
+                android:id="@+id/btnGoToLab2"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:text="CHUYỂN SANG LAB 2"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_btn_lab2"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="24dp"
+                android:layout_gravity="center_horizontal"
+                android:paddingVertical="10dp"
+                android:elevation="6dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
